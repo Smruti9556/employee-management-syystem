@@ -1,0 +1,173 @@
+EMPLOYEE MANAGEMENT SYSTEM - EXAMPLE INTERACTIONS
+==================================================
+
+SCENARIO 1: Starting the Program
+---------------------------------
+==================================================
+EMPLOYEE MANAGEMENT SYSTEM
+==================================================
+
+--------------------------------------------------
+MAIN MENU
+--------------------------------------------------
+1. Add Employee
+2. View All Employees
+3. Search for Employee
+4. Exit
+--------------------------------------------------
+
+Enter your choice (1-4): 
+
+
+SCENARIO 2: Viewing All Employees (Option 2)
+---------------------------------------------
+Enter your choice (1-4): 2
+
+====================================================================================================
+ALL EMPLOYEES
+====================================================================================================
+
+ID         Name                 Age        Department           Salary         
+----------------------------------------------------------------------------------------------------
+101        Satya                27         HR                   Rs.50000.00      
+102        Priya                30         IT                   Rs.60000.00      
+103        Rahul                25         Finance              Rs.55000.00      
+----------------------------------------------------------------------------------------------------
+
+Total Employees: 3
+
+
+SCENARIO 3: Adding a New Employee (Option 1)
+---------------------------------------------
+Enter your choice (1-4): 1
+
+==================================================
+ADD NEW EMPLOYEE
+==================================================
+
+Enter Employee ID: 104
+Enter Employee Name: Anjali
+Enter Employee Age: 29
+Enter Employee Department: Marketing
+Enter Employee Salary: 52000
+
+[SUCCESS] Employee Anjali (ID: 104) added successfully!
+
+
+SCENARIO 4: Trying to Add Duplicate Employee ID
+------------------------------------------------
+Enter your choice (1-4): 1
+
+==================================================
+ADD NEW EMPLOYEE
+==================================================
+
+Enter Employee ID: 101
+
+[ERROR] Employee ID 101 already exists!
+Please use a different Employee ID.
+
+
+SCENARIO 5: Searching for an Employee (Option 3) - Found
+---------------------------------------------------------
+Enter your choice (1-4): 3
+
+==================================================
+SEARCH EMPLOYEE
+==================================================
+
+Enter Employee ID to search: 102
+
+[SUCCESS] Employee Found!
+--------------------------------------------------
+Employee ID  : 102
+Name         : Priya
+Age          : 30
+Department   : IT
+Salary       : Rs.60000.00
+--------------------------------------------------
+
+
+SCENARIO 6: Searching for an Employee - Not Found
+--------------------------------------------------
+Enter your choice (1-4): 3
+
+==================================================
+SEARCH EMPLOYEE
+==================================================
+
+Enter Employee ID to search: 999
+
+[ERROR] Employee with ID 999 not found.
+
+
+SCENARIO 7: Invalid Age Input
+------------------------------
+Enter your choice (1-4): 1
+
+==================================================
+ADD NEW EMPLOYEE
+==================================================
+
+Enter Employee ID: 105
+Enter Employee Name: Vikram
+Enter Employee Age: 15
+
+[ERROR] Please enter a valid age (18-100)!
+
+
+SCENARIO 8: Empty Name Input
+-----------------------------
+Enter your choice (1-4): 1
+
+==================================================
+ADD NEW EMPLOYEE
+==================================================
+
+Enter Employee ID: 106
+Enter Employee Name: 
+
+[ERROR] Name cannot be empty!
+
+
+SCENARIO 9: Invalid Numeric Input
+----------------------------------
+Enter your choice (1-4): 1
+
+==================================================
+ADD NEW EMPLOYEE
+==================================================
+
+Enter Employee ID: abc
+
+[ERROR] Please enter valid numeric values for ID, Age, and Salary!
+
+
+SCENARIO 10: Exiting the Program (Option 4)
+--------------------------------------------
+Enter your choice (1-4): 4
+
+==================================================
+Thank you for using Employee Management System!
+Goodbye!
+==================================================
+
+
+SCENARIO 11: Invalid Menu Choice
+---------------------------------
+Enter your choice (1-4): 7
+
+[ERROR] Invalid choice! Please enter a number between 1 and 4.
+
+
+SUMMARY OF VALIDATIONS:
+=======================
+1. Employee ID must be unique
+2. Employee ID must be numeric
+3. Name cannot be empty
+4. Age must be between 18-100
+5. Department cannot be empty
+6. Salary must be a positive number
+7. Menu choice must be 1-4
+8. All inputs are validated with appropriate error messages
+

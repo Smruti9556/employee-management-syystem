@@ -1,0 +1,58 @@
+EMPLOYEE MANAGEMENT SYSTEM - DEMO OUTPUT
+==========================================
+
+This file demonstrates the features of the Employee Management System.
+
+INITIAL STATE:
+The system is initialized with 3 sample employees:
+- Employee 101: Satya, Age 27, HR Department, Salary Rs.50000
+- Employee 102: Priya, Age 30, IT Department, Salary Rs.60000
+- Employee 103: Rahul, Age 25, Finance Department, Salary Rs.55000
+
+MENU OPTIONS:
+1. Add Employee
+2. View All Employees
+3. Search for Employee
+4. Exit
+
+FEATURE 1: View All Employees
+==============================
+Displays all employees in a formatted table with:
+- Employee ID
+- Name
+- Age
+- Department
+- Salary
+
+FEATURE 2: Add Employee
+=======================
+Allows adding a new employee with:
+- Unique Employee ID validation
+- Name (non-empty)
+- Age (18-100)
+- Department (non-empty)
+- Salary (positive number)
+
+Error handling includes:
+- Duplicate ID detection
+- Input validation for all fields
+- Type checking for numeric values
+
+FEATURE 3: Search for Employee
+===============================
+Search by Employee ID to display:
+- Complete employee details
+- Formatted output
+- "Not found" message if ID doesn't exist
+
+FEATURE 4: Exit
+===============
+Gracefully exits the program with a thank you message.
+
+ADDITIONAL FEATURES:
+- Input validation on all fields
+- Proper error messages
+- Clean, formatted output
+- Continuous menu loop until exit
+- Exception handling for unexpected errors
+
